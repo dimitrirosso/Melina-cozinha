@@ -1,0 +1,6 @@
+{
+  "name": "Melina Cozinha e Vinho",
+  "description": "Gastronomia italiana e francesa, seleção de vinhos e ambiente acolhedor no centro de Santa Cruz do Sul, RS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
